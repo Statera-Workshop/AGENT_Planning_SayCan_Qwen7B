@@ -1,0 +1,17 @@
+{
+ "name": "agt4_saycan",
+ "group": "P4_AGENT",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "above random feasible skills + 0.2, repeated replies equal",
+ "metric": "task success rate",
+ "value": 0.35,
+ "chance": 0.0725,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.016,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 12:06",
+ "notes": "SayCan (Ahn et al. 2022): next skill = language model likelihood x feasibility of the skill. Workshop: feasibility from the simulator instead of a learned value function; Qwen/Qwen2.5-7B-Instruct; 60 tasks, success for put / stack / tower / sort [0.67, 0.53, 0.2, 0.0]; at most 14 steps per robot; peak VRAM 15.1 GiB; seed 777"
+}
